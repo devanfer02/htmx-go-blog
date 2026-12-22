@@ -1,4 +1,4 @@
-FROM golang:alpine3.20 
+FROM golang:1.26-alpine
 
 RUN apk update && apk add --no-cache git nodejs npm curl ca-certificates tzdata
 
